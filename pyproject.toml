@@ -1,0 +1,26 @@
+[project]
+name = "selenium-training"
+version = "0.1.0"
+description = "Educational project demonstrating various Selenium WebDriver techniques and use cases"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "django>=6.0.2",
+    "pytest>=9.0.2",
+    "pytest-html>=4.2.0",
+    "selenium>=4.40.0",
+    "webdriver-manager>=4.0.2",
+    "python-dotenv>=1.0.0",
+    "undetected-chromedriver>=3.5.5",
+    "setuptools>=82.0.0",
+    "selenium-stealth>=1.0.6",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py", "*_test.py", "django_*.py"]
+python_functions = ["test_*"]
+addopts = [
+    "-v",
+    "--strict-markers",
+]
